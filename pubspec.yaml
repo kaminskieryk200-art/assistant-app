@@ -1,0 +1,20 @@
+name: assistant_app
+description: A local voice assistant prototype with polished UI and placeholder native integration.
+publish_to: 'none'
+version: 0.1.0
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  permission_handler: ^10.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
